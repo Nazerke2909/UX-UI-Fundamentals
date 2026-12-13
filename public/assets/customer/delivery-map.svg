@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="350" height="126" viewBox="0 0 350 126" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Editable streets, route and markers" clip-path="url(#clip0_0_23)">
+<path id="Vector" d="M350 0H0V126H350V0Z" fill="#F5F6F3"/>
+<path id="Vector_2" d="M0 0H350V35H0V0ZM253 88H350V121H253V88ZM0 129H110V179H0V129Z" fill="#E8F5E9"/>
+<g id="Vector_3">
+<path d="M-20 32H380ZM-20 79H380ZM-20 126H380ZM-20 163H380ZM41 -20V220ZM103 -20V220ZM176 -20V220ZM250 -20V220ZM310 -20V220ZM15 207L337 -28Z" fill="black"/>
+<path d="M-20 32H380M-20 79H380M-20 126H380M-20 163H380M41 -20V220M103 -20V220M176 -20V220M250 -20V220M310 -20V220M15 207L337 -28" stroke-width="11" stroke="#E5E7EB"/>
+</g>
+<g id="Vector_4">
+<path d="M-20 32H380ZM-20 79H380ZM-20 126H380ZM-20 163H380ZM41 -20V220ZM103 -20V220ZM176 -20V220ZM250 -20V220ZM310 -20V220ZM15 207L337 -28Z" fill="black"/>
+<path d="M-20 32H380M-20 79H380M-20 126H380M-20 163H380M41 -20V220M103 -20V220M176 -20V220M250 -20V220M310 -20V220M15 207L337 -28" stroke-width="7" stroke="white"/>
+</g>
+<path id="Vector_5" d="M250 89C243.333 83.6667 240 78.6667 240 74C240 71.3478 241.054 68.8043 242.929 66.9289C244.804 65.0536 247.348 64 250 64C252.652 64 255.196 65.0536 257.071 66.9289C258.946 68.8043 260 71.3478 260 74C260 78.6667 256.667 83.6667 250 89Z" fill="#171C20" stroke-width="2" stroke="white"/>
+<path id="Vector_6" d="M250 76.7C251.491 76.7 252.7 75.4912 252.7 74C252.7 72.5088 251.491 71.3 250 71.3C248.509 71.3 247.3 72.5088 247.3 74C247.3 75.4912 248.509 76.7 250 76.7Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_23">
+<rect width="350" height="126" fill="white"/>
+</clipPath>
+</defs>
+</svg>

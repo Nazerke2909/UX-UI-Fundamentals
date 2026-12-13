@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Courier parcel and location pin" clip-path="url(#clip0_0_38)">
+<path id="Vector" d="M22.72 0.96H9.28C4.68499 0.96 0.96 4.68499 0.96 9.28V22.72C0.96 27.315 4.68499 31.04 9.28 31.04H22.72C27.315 31.04 31.04 27.315 31.04 22.72V9.28C31.04 4.68499 27.315 0.96 22.72 0.96Z" fill="#A7E8BD"/>
+<path id="Vector_2" d="M23.36 13.44C23.36 18.24 16 23.68 16 23.68C16 23.68 8.64 18.24 8.64 13.44C8.64 11.488 9.41543 9.61596 10.7957 8.23569C12.176 6.85543 14.048 6.08 16 6.08C17.952 6.08 19.824 6.85543 21.2043 8.23569C22.5846 9.61596 23.36 11.488 23.36 13.44Z" fill="#E8F5E9" stroke-width="0.96" stroke="#202522"/>
+<path id="Vector_3" d="M16 17.28L19.52 15.68V11.84L16 10.24L12.48 11.84V15.68L16 17.28ZM12.48 11.84L16 13.44M19.52 11.84L16 13.44M16 17.28V13.44" stroke-width="0.896" stroke-linejoin="round" stroke="#202522"/>
+</g>
+<defs>
+<clipPath id="clip0_0_38">
+<rect width="32" height="32" fill="white"/>
+</clipPath>
+</defs>
+</svg>
