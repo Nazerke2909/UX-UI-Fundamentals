@@ -12,9 +12,9 @@ export function SplashPage() {
         <section className="splash-page__lockup">
           <div className="splash-page__mark">
             <img
-              src="/assets/customer/auth-courier-mark.svg"
-              width="52"
-              height="52"
+              src="/assets/customer/splash-courier-mark.svg"
+              width="108"
+              height="108"
               alt=""
             />
           </div>

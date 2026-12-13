@@ -34,11 +34,6 @@
   place-items: center;
 }
 
-.splash-page__mark img {
-  transform: scale(2.077);
-  transform-origin: center;
-}
-
 .splash-page__lockup h1 {
   width: min(350px, calc(100vw - 40px));
   margin: 0;
