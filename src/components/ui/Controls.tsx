@@ -78,10 +78,12 @@ type SearchFieldProps = InputHTMLAttributes<HTMLInputElement>
 export function SearchField(props: SearchFieldProps) {
   return (
     <div className="ui-search">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <circle cx="11" cy="11" r="6" />
-        <path d="m16 16 4 4" />
-      </svg>
+      <img
+        src="/assets/customer/search.svg"
+        width="20"
+        height="20"
+        alt=""
+      />
       <input className="ui-search__control" {...props} />
     </div>
   )
@@ -123,9 +125,12 @@ export function Dropdown({
         }}
       >
         <span>{value}</span>
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="m7 10 5 5 5-5" />
-        </svg>
+        <img
+          src="/assets/customer/down.svg"
+          width="20"
+          height="20"
+          alt=""
+        />
       </button>
       {open ? (
         <div id={id} className="ui-dropdown__menu" role="listbox">

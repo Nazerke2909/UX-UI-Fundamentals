@@ -20,11 +20,29 @@ export function StatusBadge({ status }: StatusBadgeProps) {
   const cancelled = status === 'Cancelled' || status === 'Offline'
   const completed =
     status === 'Completed' || status === 'Online' || status === 'Delivered'
+  const icon =
+    status === 'In transit'
+      ? '/assets/customer/route.svg'
+      : cancelled
+        ? '/assets/customer/close.svg'
+        : completed
+          ? '/assets/customer/delivered-check.svg'
+          : null
   const symbol = cancelled ? '×' : completed ? '✓' : '◉'
 
   return (
     <span className={`ui-status-badge ${cancelled ? 'ui-status-badge--cancelled' : ''}`}>
-      <span aria-hidden="true">{symbol}</span>
+      {icon ? (
+        <img
+          className="ui-status-badge__icon"
+          src={icon}
+          width="20"
+          height="20"
+          alt=""
+        />
+      ) : (
+        <span aria-hidden="true">{symbol}</span>
+      )}
       {status}
     </span>
   )

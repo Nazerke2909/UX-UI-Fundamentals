@@ -99,13 +99,12 @@
   background: var(--color-white);
 }
 
-.ui-search svg {
+.ui-search img {
   width: 20px;
   height: 20px;
-  fill: none;
-  stroke: var(--color-primary-text);
-  stroke-linecap: round;
-  stroke-width: 1.8;
+  display: block;
+  object-fit: contain;
+  object-position: center;
 }
 
 .ui-search__control {
@@ -148,14 +147,12 @@
   cursor: pointer;
 }
 
-.ui-dropdown__trigger svg {
+.ui-dropdown__trigger img {
   width: 20px;
   height: 20px;
-  fill: none;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 1.8;
+  display: block;
+  object-fit: contain;
+  object-position: center;
 }
 
 .ui-dropdown__menu {
@@ -363,6 +360,14 @@
 .ui-status-badge--cancelled {
   background: var(--color-main-background);
   border: 1px solid var(--color-borders);
+}
+
+.ui-status-badge__icon {
+  width: 20px;
+  height: 20px;
+  display: block;
+  object-fit: contain;
+  object-position: center;
 }
 
 .ui-modal-backdrop {
