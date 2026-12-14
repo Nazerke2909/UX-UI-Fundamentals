@@ -263,3 +263,4 @@ The project is a Git repository on:
 ```text
 main -> origin/main
 ```
+Figma link: https://www.figma.com/design/BirwSUzROpgzvr9QJmVMrc/Courier-Service-Platform-—-Final-Project?node-id=5-2&p=f&t=brKCwY8AOzdiocaN-0
